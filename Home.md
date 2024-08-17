@@ -1,0 +1,3 @@
+Welcome to the Financial-Forecasting-Platform wiki!
+
+To build a financial forecasting system, start by collecting historical stock price data using the `yfinance` library. Next, preprocess this data by normalizing and reshaping it to be compatible with an LSTM (Long Short-Term Memory) model. After preparing the data, create and train the LSTM model to predict future stock prices. Once the model is trained, use it to make future predictions and visualize the results with plots that compare actual and predicted prices, highlighting potential trends. Optionally, you can enhance the system with additional features or deploy it with a web-based interface for broader access.
